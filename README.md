@@ -2,6 +2,8 @@
 
 A GRUB theme for Parch Linux featuring an aurora background, a green/cyan/blue accent palette drawn from the Parch brand, DIN 2014 and Terminus fonts for the boot menu text, and card style selection indicators with a soft glow effect. The layout is vertical with left aligned menu items and generous spacing for readability. The icons directory includes labels for over eighty operating systems and tools.
 
+![Screenshot](src/screenshot/screenshot.png)
+
 ### Prerequisites
 
 You need GRUB installed and working on your system. You also need bash and root access to run the install script.
