@@ -9,7 +9,7 @@ url="https://github.com/parchlinux/parch-grub-theme"
 license=('BSD')
 depends=('grub')
 makedepends=()
-source=("$pkgname-$pkgver.tar.gz::https://github.com/parchlinux/parch-grub-theme/archive/v$pkgver.tar.gz")
+source=("$pkgname-$pkgver.tar.gz::https://github.com/parchlinux/parch-grub-theme/archive/refs/tags/v$pkgver.tar.gz")
 sha256sums=('SKIP')
 
 package() {
