@@ -13,6 +13,7 @@ dist:
 	@cp LICENSE /tmp/$(PACKAGE_NAME)-$(VERSION)/
 	@cp README.md /tmp/$(PACKAGE_NAME)-$(VERSION)/
 	@cp PKGBUILD /tmp/$(PACKAGE_NAME)-$(VERSION)/
+	@cp parch-grub-theme.install /tmp/$(PACKAGE_NAME)-$(VERSION)/
 	@cd /tmp && tar czf $(PACKAGE_NAME)-$(VERSION).tar.gz $(PACKAGE_NAME)-$(VERSION)
 	@mv /tmp/$(PACKAGE_NAME)-$(VERSION).tar.gz .
 	@rm -rf /tmp/$(PACKAGE_NAME)-$(VERSION)
